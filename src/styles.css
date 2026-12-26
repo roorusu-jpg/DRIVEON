@@ -53,3 +53,13 @@ button{font:inherit}
 .next-step p{font-size:11px;color:#91a4b1;line-height:1.8;margin:0}
 footer{display:flex;justify-content:space-between;gap:10px;padding:23px 3px 0;color:#647987;font-size:8px}
 @media(max-width:720px){.app-shell{padding:20px 16px}.hero{padding:42px 0 28px}.dashboard{grid-template-columns:1fr}.timer-panel,.drive-panel{padding:20px}.timer-ring{width:190px;height:190px}.next-step{align-items:flex-start}footer{flex-wrap:wrap}.status{font-size:8px}}
+
+.phase-switch{display:flex;gap:8px;margin-top:20px}
+.phase-button{flex:1;min-height:38px;border:1px solid #3c5262;border-radius:9px;background:#142330;color:#9fb2bf;display:flex;align-items:center;justify-content:center;gap:7px;font-size:11px;cursor:pointer}
+.phase-button.active{background:#294354;border-color:#91b2c8;color:#e4f0f7}
+.data-panel{margin-top:18px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.data-panel h2{font-size:15px;margin:5px 0}
+.data-panel p{font-size:11px;color:#91a4b1;line-height:1.7;margin:0}
+.reset-data-button{flex:0 0 auto;border:1px solid #526777;border-radius:9px;background:#172936;color:#c2d1da;padding:10px 14px;font-size:11px;cursor:pointer}
+.reset-data-button:hover{background:#263d4c}
+@media(max-width:520px){.data-panel{align-items:flex-start;flex-direction:column}.reset-data-button{width:100%}}
