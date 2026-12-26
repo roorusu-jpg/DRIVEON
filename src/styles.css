@@ -63,3 +63,9 @@ footer{display:flex;justify-content:space-between;gap:10px;padding:23px 3px 0;co
 .reset-data-button{flex:0 0 auto;border:1px solid #526777;border-radius:9px;background:#172936;color:#c2d1da;padding:10px 14px;font-size:11px;cursor:pointer}
 .reset-data-button:hover{background:#263d4c}
 @media(max-width:520px){.data-panel{align-items:flex-start;flex-direction:column}.reset-data-button{width:100%}}
+
+.live-map{height:250px;margin:22px 0 18px;position:relative;overflow:hidden;border:1px solid #34505a;border-radius:12px;background:#172c35}
+.leaflet-map{height:100%;width:100%;z-index:1}
+.live-map .leaflet-control-attribution{font-size:8px}
+.live-map .leaflet-control-zoom a{background:#142330;color:#dceaf2;border-color:#425a69}
+.map-overlay-label{position:absolute;z-index:500;left:12px;top:12px;padding:7px 9px;border-radius:6px;background:rgba(12,24,34,.88);border:1px solid #536d7d;color:#d5e6ef;font:9px 'DM Mono',monospace;letter-spacing:1px;pointer-events:none}
