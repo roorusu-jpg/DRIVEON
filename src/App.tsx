@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Gauge, MapPinned, Route, Timer, Play, Pause, RotateCcw, Coffee } from "lucide-react";
+import DriveMap from "./DriveMap";
 
 const WORK_SECONDS = 25 * 60;
 const BREAK_SECONDS = 5 * 60;
@@ -168,18 +169,14 @@ export default function App() {
             <div><span className="section-kicker">YOUR JOURNEY</span><h2>ドライブ状況</h2></div>
             <Route size={20} className="muted-icon" />
           </div>
-          <div className="map-preview">
-            <div className="map-grid" />
-            <div className="route-line"><span className="route-start" /><span className="route-end"><MapPinned size={18} /></span></div>
-            <div className="map-caption"><span>TOKYO</span><span>JAPAN ROUTE</span></div>
-          </div>
+          <DriveMap />
           <div className="drive-stats">
             <div><span className="stat-label">CURRENT LOCATION</span><strong>東京駅</strong></div>
             <div><span className="stat-label">SIMULATED DISTANCE</span><strong>{distanceKm.toFixed(1)} <small>km</small></strong></div>
             <div><span className="stat-label">TOTAL FOCUS</span><strong>{formatTime(session.focusSeconds)}</strong></div>
             <div><span className="stat-label">DRIVE POINTS</span><strong>{Math.floor(distanceKm).toLocaleString("ja-JP")} <small>pt</small></strong></div>
           </div>
-          <p className="panel-footnote">走行距離は仮の時速60km換算です。実際の道路ルートに合わせた速度・位置計算は次の段階で実装します。</p>
+          <p className="panel-footnote">地図は国土地理院タイルを表示しています。現在は東京駅の出発地点のみで、全国ルートの道路経路はこれから構築します。走行距離は仮の時速60km換算です。</p>
         </article>
       </section>
 
